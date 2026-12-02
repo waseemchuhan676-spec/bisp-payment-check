@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Disclaimer for BISP Payment Check 8171 — this unofficial website is not affiliated with BISP; always confirm your payment on 8171 or the official portal." />
+    <link rel="canonical" href="https://bisp-payment-check.vercel.app/disclaimer.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bisp-payment-check.vercel.app/disclaimer.html" />
+    <meta property="og:title" content="Disclaimer — BISP Payment Check 8171" />
+    <meta property="og:description" content="Disclaimer for BISP Payment Check 8171 — this unofficial website is not affiliated with BISP; always confirm your payment on 8171 or the official portal." />
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
+    <title>Disclaimer — BISP Payment Check 8171</title>
+    <style>
+      :root {
+        --blue: #0F3D8E;
+        --blue-dark: #0a2f6e;
+        --green: #00A651;
+        --green-dark: #006837;
+        --green-soft: #e6f4ec;
+        --gold: #F0A500;
+        --red: #C1272D;
+        --bg: #f5f5f5;
+        --card: #ffffff;
+        --ink: #222222;
+        --muted: #555555;
+        --line: #e2e2e2;
+        --danger: #b3261e;
+        --danger-soft: #fbeae9;
+        --warn-bg: #fff7e0;
+        --warn-line: #ecd27a;
+        --warn-ink: #5c4a08;
+        --shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        color-scheme: light;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        line-height: 1.55;
+      }
+      a { color: var(--blue); }
+
+      /* ---------- Utility top bar ---------- */
+      .topbar { background: #f0f0f0; border-bottom: 1px solid #e0e0e0; font-size: 0.82rem; color: #444444; }
+      .topbar-inner { max-width: 1150px; margin: 0 auto; padding: 6px 16px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+      .topbar a { color: var(--blue); font-weight: 700; text-decoration: none; }
+
+      /* ---------- Logo row ---------- */
+      .site-header { background: #ffffff; border-bottom: 1px solid var(--line); }
+      .header-inner { max-width: 1150px; margin: 0 auto; padding: 14px 16px; display: flex; align-items: center; gap: 22px; }
+      .portal-banner { flex: 0 1 560px; min-width: 0; }
+      .portal-banner img { display: block; width: 100%; height: auto; border-radius: 6px; }
+      .site-title { min-width: 0; }
+      .site-title .t1 { display: block; font-size: 1.35rem; font-weight: 800; color: #222222; text-decoration: underline; line-height: 1.3; }
+      .site-title .t2 { display: block; margin-top: 4px; font-size: 0.95rem; font-weight: 700; color: var(--green-dark); }
+
+      /* ---------- Main navigation (dark royal blue) ---------- */
+      .mainnav { background: var(--blue); position: sticky; top: 0; z-index: 30; }
+      .nav-inner { max-width: 1150px; margin: 0 auto; padding: 0 8px; display: flex; flex-wrap: wrap; }
+      .mainnav a { color: #ffffff; font-size: 0.9rem; font-weight: 700; text-decoration: none; padding: 13px 14px; }
+      .mainnav a:hover { background: rgba(255, 255, 255, 0.12); }
+      .mainnav a[aria-current="page"] { background: var(--blue-dark); box-shadow: inset 0 -3px 0 var(--gold); }
+
+      /* ---------- Main column ---------- */
+      .wrap { max-width: 980px; margin: 0 auto; padding: 0 16px 40px; }
+      h1 {
+        font-size: 1.6rem;
+        line-height: 1.25;
+        margin: 24px 0 6px;
+        text-transform: uppercase;
+        font-weight: 800;
+        color: #222222;
+        display: inline-block;
+        border-bottom: 3px solid var(--gold);
+        padding-bottom: 8px;
+      }
+      h1 .code { color: var(--green-dark); white-space: nowrap; }
+      .sub { margin: 10px 0 0; color: var(--muted); font-size: 1rem; max-width: 60ch; }
+      .urdu-name {
+        font-family: "Noto Nastaliq Urdu", serif;
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--green-dark);
+        margin: 10px 0 0;
+        line-height: 2;
+        text-align: left;
+      }
+
+      /* ---------- Hero grid: check card + service tiles ---------- */
+      .hero-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 18px; margin-top: 20px; align-items: start; }
+      .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      .tile {
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+        min-height: 118px; border-radius: 8px; padding: 16px 8px;
+        text-decoration: none; color: #ffffff; font-size: 0.85rem; font-weight: 800;
+        text-transform: uppercase; text-align: center; line-height: 1.35; box-shadow: var(--shadow);
+      }
+      .tile svg { width: 30px; height: 30px; }
+      .tile-green { background: var(--green); }
+      .tile-blue1 { background: #2E5A88; }
+      .tile-blue2 { background: #4A7094; }
+      .tile-blue3 { background: #7AA8C9; }
+
+      /* ---------- Check card ---------- */
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        box-shadow: var(--shadow);
+        padding: 22px 18px;
+      }
+      label[for="cnic"] {
+        display: block;
+        font-weight: 700;
+        font-size: 1.05rem;
+        margin-bottom: 8px;
+      }
+      .cnic-row { display: flex; gap: 10px; }
+      #cnic {
+        flex: 1 1 auto;
+        min-width: 0;
+        font-size: 1.3rem;
+        letter-spacing: 0.06em;
+        padding: 14px 14px;
+        border: 2px solid var(--line);
+        border-radius: 8px;
+        background: var(--card);
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+      }
+      #cnic:focus {
+        outline: none;
+        border-color: var(--green);
+        box-shadow: 0 0 0 3px var(--green-soft);
+      }
+      #cnic.invalid { border-color: var(--danger); }
+      .hint {
+        margin: 8px 0 0;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+      .hint b { color: var(--ink); font-variant-numeric: tabular-nums; }
+      .error {
+        display: none;
+        margin: 10px 0 0;
+        background: var(--danger-soft);
+        color: var(--danger);
+        border-radius: 8px;
+        padding: 10px 12px;
+        font-size: 0.95rem;
+        font-weight: 600;
+      }
+      .error.show { display: block; }
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        min-height: 56px;
+        padding: 14px 18px;
+        border-radius: 8px;
+        border: 0;
+        font-size: 1.08rem;
+        font-weight: 700;
+        cursor: pointer;
+        text-decoration: none;
+        text-align: center;
+      }
+      .btn-primary {
+        background: var(--green);
+        color: #ffffff;
+        margin-top: 16px;
+      }
+      .btn-primary:active { background: var(--green-dark); }
+      .btn-outline {
+        background: var(--card);
+        color: var(--green-dark);
+        border: 2px solid var(--green);
+      }
+      .btn svg { flex: 0 0 auto; }
+      .privacy {
+        margin: 14px 0 0;
+        font-size: 0.88rem;
+        color: var(--muted);
+        display: flex;
+        gap: 8px;
+        align-items: flex-start;
+      }
+      .privacy svg { flex: 0 0 auto; margin-top: 2px; }
+
+      /* ---------- Result / actions ---------- */
+      .actions {
+        display: none;
+        margin-top: 18px;
+        border-top: 1px dashed var(--line);
+        padding-top: 18px;
+      }
+      .actions.show { display: block; }
+      .actions h2 {
+        font-size: 1.05rem;
+        margin: 0 0 4px;
+      }
+      .actions p { margin: 0 0 14px; color: var(--muted); font-size: 0.95rem; }
+      .actions .cnic-echo {
+        font-weight: 700;
+        color: var(--ink);
+        font-variant-numeric: tabular-nums;
+        letter-spacing: 0.04em;
+      }
+      .actions .btn + .btn { margin-top: 10px; }
+      .copied {
+        display: none;
+        margin-top: 10px;
+        font-size: 0.92rem;
+        font-weight: 600;
+        color: var(--green-dark);
+        text-align: center;
+      }
+      .copied.show { display: block; }
+      .desktop-note {
+        display: none;
+        margin-top: 12px;
+        background: var(--green-soft);
+        border-radius: 8px;
+        padding: 12px;
+        font-size: 0.93rem;
+      }
+      .desktop-note.show { display: block; }
+      .desktop-note b { font-variant-numeric: tabular-nums; }
+
+      /* ---------- Steps ---------- */
+      .steps { margin-top: 26px; }
+      .steps h2, .info h2 {
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        margin: 0 0 12px;
+        display: inline-block;
+        border-bottom: 3px solid var(--gold);
+        padding-bottom: 6px;
+      }
+      .step {
+        display: flex;
+        gap: 14px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 14px 16px;
+      }
+      .step + .step { margin-top: 10px; }
+      .step-num {
+        flex: 0 0 auto;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: var(--blue);
+        color: #fff;
+        font-weight: 700;
+        font-size: 1.1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .step p { margin: 2px 0 0; }
+      .step p b { display: block; font-size: 1rem; }
+      .step p span { color: var(--muted); font-size: 0.93rem; }
+
+      /* ---------- Info ---------- */
+      .info { margin-top: 26px; }
+      .info-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      .info-item {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 14px 16px;
+      }
+      .info-item .k {
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin: 0;
+      }
+      .info-item .v {
+        font-size: 1.3rem;
+        font-weight: 800;
+        color: var(--green-dark);
+        margin: 4px 0 2px;
+        font-variant-numeric: tabular-nums;
+      }
+      .info-item .d { margin: 0; font-size: 0.9rem; color: var(--muted); }
+      .info-item a { color: var(--green-dark); text-decoration: none; }
+      .warn {
+        margin-top: 12px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-left: 4px solid var(--red);
+        border-radius: 6px;
+        padding: 14px 16px;
+        font-size: 0.95rem;
+      }
+      .warn b { display: block; margin-bottom: 2px; color: var(--red); text-transform: uppercase; }
+      .warn p { margin: 0; }
+
+      /* ---------- Ad slot (Adsterra banner) ---------- */
+      .ad-slot-wrap { margin-top: 22px; }
+      .ad-slot-label {
+        display: block;
+        text-align: center;
+        font-size: 0.72rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 4px;
+      }
+      .ad-slot-box {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 6px;
+        min-height: 90px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .direct-link {
+        display: block;
+        text-align: center;
+        font-size: 0.85rem;
+        color: var(--muted);
+        margin-top: 6px;
+      }
+
+      /* ---------- Dark footer ---------- */
+      footer { background: #111111; color: #cccccc; margin-top: 34px; }
+      .footer-inner {
+        max-width: 1150px;
+        margin: 0 auto;
+        padding: 28px 16px 20px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+      }
+      .footer-col h3 {
+        color: #ffffff;
+        font-size: 1rem;
+        text-transform: uppercase;
+        margin: 0 0 12px;
+      }
+      .footer-col h3::after {
+        content: "";
+        display: block;
+        width: 30px;
+        height: 2px;
+        background: #ffffff;
+        margin-top: 8px;
+      }
+      .footer-col p { margin: 0 0 8px; font-size: 0.92rem; }
+      .footer-col a { color: #cccccc; text-decoration: none; }
+      .footer-col a:hover { color: #ffffff; }
+      .footer-col a::before { content: "A  "; }
+      .footer-bottom {
+        border-top: 1px solid #333333;
+        padding: 12px 16px;
+        text-align: center;
+        font-size: 0.85rem;
+        color: #999999;
+      }
+
+      /* ---------- Responsive ---------- */
+      @media (max-width: 860px) {
+        .hero-grid { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 720px) {
+        .header-inner { flex-direction: column; align-items: flex-start; gap: 10px; }
+        .portal-banner { flex-basis: auto; width: 100%; }
+        .site-title .t1 { font-size: 1.15rem; }
+        .footer-inner { grid-template-columns: 1fr; }
+      }
+      @media (max-width: 430px) {
+        .info-grid { grid-template-columns: 1fr; }
+      }
+    
+      /* ---------- Inner pages ---------- */
+      .page-body.card { margin-top: 20px; }
+      .page-body h2 { font-size: 1.15rem; margin: 0 0 8px; }
+      .page-body p, .page-body li { font-size: 0.98rem; }
+      .page-body ol, .page-body ul { padding-inline-start: 22px; margin: 8px 0; }
+      .page-body li + li { margin-top: 6px; }
+      .page-body .btn { margin-top: 14px; }
+      .page-body .field { margin-bottom: 12px; }
+      .page-body input[type="text"], .page-body input[type="tel"], .page-body input[type="number"] { width: 100%; font-size: 1.05rem; padding: 12px 14px; border: 2px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); }
+      .page-body input:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px var(--green-soft); }
+      .page-body .form-note { margin: 12px 0 0; font-size: 0.88rem; color: var(--muted); }
+      .checklist { display: none; margin-top: 18px; border-top: 1px dashed var(--line); padding-top: 18px; }
+      .checklist.show { display: block; }
+      .checklist h3 { font-size: 1.05rem; margin: 0 0 8px; }
+      .checklist dl { margin: 0 0 12px; }
+      .checklist dt { font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+      .checklist dd { margin: 0 0 8px; }
+      .checklist ul { padding-inline-start: 22px; margin: 8px 0; }
+      .token-box { margin: 0 0 14px; padding: 16px; border: 2px dashed var(--green); border-radius: 10px; background: var(--green-soft); text-align: center; }
+      .token-label { margin: 0 0 4px; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+      .token-value { margin: 0 0 10px; font-size: 1.6rem; font-weight: 800; letter-spacing: 0.08em; color: var(--green); }
+      .token-note { margin: 10px 0 0; font-size: 0.88rem; color: var(--muted); text-align: left; }
+      .status-wrap { text-align: center; margin-bottom: 14px; }
+      .status-badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #FFF3CD; color: #7A5A00; border: 1px solid #E6C87A; font-weight: 700; font-size: 0.98rem; }
+      .status-note { margin: 8px 0 0; font-size: 0.9rem; color: var(--muted); }
+      .page-body select { width: 100%; font-size: 1.05rem; padding: 12px 14px; border: 2px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); }
+      .page-body select:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px var(--green-soft); }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Disclaimer — BISP Payment Check 8171",
+  "url": "https://bisp-payment-check.vercel.app/disclaimer.html",
+  "description": "Disclaimer for BISP Payment Check 8171 — this unofficial website is not affiliated with BISP; always confirm your payment on 8171 or the official portal.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "BISP Payment Check — 8171",
+    "url": "https://bisp-payment-check.vercel.app/"
+  }
+}
+    </script>
+  </head>
+  <body>
+<div class="topbar">
+      <div class="topbar-inner">
+        <span>8171 is the only official BISP number</span>
+        <span>Helpline <a href="tel:080026477">0800-26477</a></span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="portal-banner"><img src="bisp-banner.png" alt="Benazir Income Support Programme — 8171" /></div>
+        <div class="site-title">
+          <span class="t1">Benazir Income Support Programme</span>
+          <span class="t2">پیمنٹ چیک — غیر سرکاری مددگار</span>
+        </div>
+      </div>
+    </header>
+    <nav class="mainnav" aria-label="Pages">
+      <div class="nav-inner">
+        <a href="index.html">Home</a>
+        <a href="how-to-check-survey.html">Survey Check</a>
+        <a href="taleemi-wazaif.html">Taleemi Wazaif</a>
+        <a href="next-survey.html">Next Survey</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </nav>
+    <main class="wrap">
+      <h1>Disclaimer</h1>
+      <p class="sub">Read this before using the information on this website.</p>
+
+<section class="card page-body" aria-labelledby="disclaimer-list">
+        <h2 id="disclaimer-list">Disclaimer</h2>
+        <ol>
+          <li><b>Not affiliated:</b> This website is not affiliated with the Benazir Income Support Programme (BISP) or the Government of Pakistan, and it does not speak for them.</li>
+          <li><b>Information only:</b> Everything on this website is general guidance. Amounts, procedures and payment dates can change — BISP's own announcements always prevail.</li>
+          <li><b>This website cannot check your status:</b> It cannot check your payment, eligibility or survey status. Only the 8171 SMS service and the official portal 8171.bisp.gov.pk can do that.</li>
+          <li><b>Verify before acting:</b> Before travelling to collect a payment or paying anyone, confirm your status through 8171 or the BISP helpline 0800-26477.</li>
+          <li><b>No liability:</b> We are not responsible for decisions, losses or delays that result from using the information on this website.</li>
+          <li><b>Advertisements:</b> Advertisements on this website are third-party content. They are not checked or endorsed by this website or by BISP.</li>
+        </ol>
+      </section>
+      
+      <!-- Adsterra Banner 300x250 (BISP site unit) -->
+      <div class="ad-slot-wrap" aria-label="Sponsored Advertisement">
+        <span class="ad-slot-label">Sponsored Advertisement</span>
+        <div class="ad-slot-box">
+          <script>
+          atOptions = {
+           'key' : 'ac6801a348f025b565c6a163d81e0cec',
+           'format' : 'iframe',
+           'height' : 250,
+           'width' : 300,
+           'params' : {}
+          };
+          </script>
+          <script src="https://bauval.org/22/ac6801a348f025b565c6a163d81e0cec"></script>
+        </div>
+        <a class="direct-link" href="https://asiafilm.org/4/d59559a5b64ecc734bbb2c20ed96faf8" target="_blank" rel="noopener sponsored">Sponsored Link</a>
+      </div>
+      <!-- Adsterra Native Banner -->
+      <div class="ad-slot-wrap" aria-label="Sponsored Advertisement">
+        <span class="ad-slot-label">Sponsored Advertisement</span>
+        <div class="ad-slot-box">
+          <script async="async" data-cfasync="false" src="https://bauval.org/21/5182b32046fbd49ca7638ba9c80c6134"></script>
+          <div id="container-5182b32046fbd49ca7638ba9c80c6134"></div>
+        </div>
+      </div>
+      <!-- Adsterra Banner 728x90 -->
+      <div class="ad-slot-wrap" aria-label="Sponsored Advertisement">
+        <span class="ad-slot-label">Sponsored Advertisement</span>
+        <div class="ad-slot-box" style="display:flex;justify-content:center;overflow:hidden;">
+          <script>
+          atOptions = {
+           'key' : '600d4d929fe63320a3f2e123a9b5637d',
+           'format' : 'iframe',
+           'height' : 90,
+           'width' : 728,
+           'params' : {}
+          };
+          </script>
+          <script src="https://bauval.org/22/600d4d929fe63320a3f2e123a9b5637d"></script>
+        </div>
+      </div>
+
+    </main>
+<footer>
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h3>Find Us</h3>
+          <p>BISP Helpline (free): <a href="tel:080026477">0800-26477</a></p>
+          <p>Official portal: <a href="https://8171.bisp.gov.pk" target="_blank" rel="noopener">8171.bisp.gov.pk</a></p>
+          <p>Official SMS code: <b>8171</b></p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <p><a href="index.html">Payment Check</a></p>
+          <p><a href="how-to-check-survey.html">Survey Check</a></p>
+          <p><a href="taleemi-wazaif.html">Taleemi Wazaif</a></p>
+          <p><a href="next-survey.html">Next Survey</a></p>
+          <p><a href="privacy-policy.html">Privacy Policy</a></p>
+          <p><a href="terms.html">Terms of Use</a></p>
+          <p><a href="disclaimer.html">Disclaimer</a></p>
+          <p><a href="about.html">About</a></p>
+          <p><a href="contact.html">Contact</a></p>
+          <p><a href="terms.html">Terms of Use</a></p>
+          <p><a href="disclaimer.html">Disclaimer</a></p>
+          <p><a href="about.html">About</a></p>
+          <p><a href="contact.html">Contact</a></p>
+        </div>
+        <div class="footer-col">
+          <h3>About This Site</h3>
+          <p>BISP Payment Check is an unofficial helper website. It does not check payments itself — the official payment reply comes only from 8171 SMS or the official portal.</p>
+          <p>Never pay a fee or share your PIN/OTP with anyone.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">BISP Payment Check — an unofficial helper website. Benazir Income Support Programme is a Government of Pakistan programme.</div>
+    </footer>
+    
+    <!-- Adsterra Popunder -->
+    <script data-cfasync="false" src="https://abscloud.org/1/f09e11d5376ed2a92b095bbe640eda03"></script>
+    <!-- Adsterra Social Bar -->
+    <script data-cfasync="false" src="https://bauval.org/14/6dfa238d8032c633eb0ba779ed0d9db5"></script>
+  </body>
+</html>
